@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fichas ORTO</title>
+<meta name="description" content="Fichas de personagem do ORTO.">
+<meta name="theme-color" content="#141218">
+<meta name="apple-mobile-web-app-title" content="ORTO">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="icone-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icone-180.png">
+<script>
+// Endereço da ficha. Se a implantação mudar de link, trocar só esta linha.
+var APP = 'https://script.google.com/macros/s/AKfycbz-xR-2wwe8GvFBTteLE06p9i4ymLulaen0qBwCCBGpz1eYGnZ9iBYU9hXl-pHIivoQ4g/exec';
+// Aberta pelo ícone da tela inicial: vai direto para a ficha.
+var INSTALADO = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+if (INSTALADO) location.replace(APP);
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#141218;color:#ede7dc;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:440px;margin:0 auto;padding:40px 20px 48px;text-align:center}
+img{width:148px;height:148px;display:block;margin:0 auto}
+h1{font:700 34px/1.1 Georgia,serif;letter-spacing:.1em;margin:4px 0 6px}
+p{margin:0 0 24px;color:#b3ab9f}
+a.abrir{display:block;background:#e8834a;color:#141218;font-weight:700;text-decoration:none;padding:15px;border-radius:12px}
+a.abrir:focus-visible{outline:3px solid #ede7dc;outline-offset:3px}
+section{text-align:left;margin-top:36px;border-top:1px solid #34303a;padding-top:22px}
+h2{font-size:19px;margin:0 0 12px}
+h3{font-size:16px;margin:18px 0 4px;color:#e8834a}
+ol{margin:0;padding-left:22px}
+</style>
+</head>
+<body>
+<main>
+<img src="icone-512.png" alt="" width="148" height="148">
+<h1>ORTO</h1>
+<p>Fichas de personagem</p>
+<a class="abrir" id="abrir" href="https://script.google.com/macros/s/AKfycbz-xR-2wwe8GvFBTteLE06p9i4ymLulaen0qBwCCBGpz1eYGnZ9iBYU9hXl-pHIivoQ4g/exec">Abrir a ficha</a>
+<section>
+<h2>Colocar na tela inicial do celular</h2>
+<h3>Android (Chrome)</h3>
+<ol><li>Toque no menu de três pontos.</li><li>Toque em "Adicionar à tela inicial" ou "Instalar app".</li><li>Confirme.</li></ol>
+<h3>iPhone (Safari)</h3>
+<ol><li>Toque no botão Compartilhar.</li><li>Toque em "Adicionar à Tela de Início".</li><li>Toque em "Adicionar".</li></ol>
+</section>
+</main>
+<script>document.getElementById('abrir').href = APP;</script>
+</body>
+</html>
